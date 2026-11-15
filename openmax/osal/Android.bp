@@ -19,7 +19,7 @@ cc_library_static {
     ],
 
     header_libs: [
-        "device_kernel_headers",
+        "//hardware/samsung_slsi-linaro/exynos:exynos_bsp_kernel_headers",
         "media_plugin_headers",
     ],
 
@@ -60,7 +60,7 @@ cc_library_static {
     ],
 
     header_libs: [
-        "device_kernel_headers",
+        "//hardware/samsung_slsi-linaro/exynos:exynos_bsp_kernel_headers",
         "media_plugin_headers",
     ],
 
@@ -159,7 +159,7 @@ cc_library_static {
     ],
 
     header_libs: [
-        "device_kernel_headers",
+        "//hardware/samsung_slsi-linaro/exynos:exynos_bsp_kernel_headers",
         "media_plugin_headers",
     ],
 
