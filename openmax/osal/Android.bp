@@ -161,6 +161,9 @@ cc_library_static {
     header_libs: [
         "//hardware/samsung_slsi-linaro/exynos:exynos_bsp_kernel_headers",
         "media_plugin_headers",
+        // gralloc_priv.h (gralloc0) includes <linux/ion.h>; it came from libion
+        // before the unused libion library was dropped.
+        "libion_headers",
     ],
 
     shared_libs: [
